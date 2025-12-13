@@ -43,9 +43,9 @@ Ideal para estudos e para portfólio Front-End.
 
 ---
 
-## 📦 Como Rodar o Projeto
+📦 Como Rodar o Projeto
 
-### 🔧 1. Clone o repositório
+🔧 1. Clone o repositório
 ```bash
 git clone https://github.com/Angelicafg/pokemon-api.git
 
