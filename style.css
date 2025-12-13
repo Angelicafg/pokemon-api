@@ -1,0 +1,55 @@
+/* style.css (completo e definitivo) */
+
+:root{
+  --bg1: #ffdd57;
+  --bg2: #ff914d;
+  --card-bg: rgba(255,255,255,0.42);
+  --muted: #4b5563;
+}
+
+*{box-sizing:border-box;margin:0;padding:0}
+body{
+  font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, Arial;
+  background: linear-gradient(135deg, var(--bg1), var(--bg2));
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  gap:18px;
+  min-height:100vh;
+  padding:28px;
+  color:#111827;
+}
+
+h1{font-size:28px;color:#111;font-weight:700;text-shadow:0 1px 0 rgba(255,255,255,0.3)}
+
+.card{
+  width:320px;
+  background: var(--card-bg);
+  -webkit-backdrop-filter: blur(10px);
+  backdrop-filter: blur(10px);
+  border-radius:16px;
+  padding:18px;
+  box-shadow:0 8px 30px rgba(15,23,42,0.08);
+  text-align:center;
+}
+
+.controls{display:flex;gap:8px;margin-bottom:12px}
+.input{flex:1;padding:10px 12px;border-radius:10px;border:1px solid rgba(0,0,0,0.08)}
+.btn{padding:9px 12px;border-radius:10px;border:none;background:rgba(255,255,255,0.25);cursor:pointer;font-weight:700}
+.btn.small{padding:8px 10px;font-size:13px}
+.btn:disabled{opacity:0.45;cursor:not-allowed}
+
+.nav-buttons{display:flex;justify-content:center;gap:12px;margin-bottom:12px}
+
+#foto{width:150px;height:150px;object-fit:contain;margin:6px auto}
+#nome{font-size:20px;margin-top:8px}
+.mensagem{margin-top:8px;color:#6b2d00}
+
+.history{width:320px;background:rgba(255,255,255,0.18);padding:12px;border-radius:12px;box-shadow:0 6px 18px rgba(0,0,0,0.06)}
+.history h2{margin-bottom:8px;font-size:16px}
+#historyList{display:flex;flex-direction:column;gap:8px;max-height:180px;overflow:auto}
+.pokemon-item{display:flex;align-items:center;justify-content:space-between;padding:8px 10px;background:rgba(255,255,255,0.6);border-radius:10px;cursor:pointer}
+.pokemon-item img{width:40px;height:40px;object-fit:contain;margin-right:10px}
+.pokemon-item span{font-weight:700}
+
+@media(max-width:420px){.card,.history{width:92%}.controls{flex-direction:column}.nav-buttons{flex-wrap:wrap}}

@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pokémon API - HTML</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <h1>Pokémon - Buscador</h1>
+
+  <div id="card" class="card">
+    <div class="controls">
+      <input id="inputNome" class="input" type="text" placeholder="Digite o nome do Pokémon (ex: pikachu)" />
+      <button id="btnBuscar" class="btn">Buscar</button>
+    </div>
+
+    <div class="nav-buttons">
+      <button id="btnAnterior" class="btn" disabled>⟵ Anterior</button>
+      <button id="btnProximo" class="btn" disabled>Próximo ⟶</button>
+    </div>
+
+    <img id="foto" src="" alt="Imagem do Pokémon" />
+    <h2 id="nome">—</h2>
+    <p><strong>ID:</strong> <span id="idPokemon">—</span></p>
+    <p><strong>Peso:</strong> <span id="peso">—</span> kg</p>
+
+    <p id="mensagem" class="mensagem"></p>
+  </div>
+
+  <div id="history" class="history">
+    <h2>Histórico</h2>
+    <div id="historyList"></div>
+    <button id="btnLimpar" class="btn small">Limpar histórico</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
